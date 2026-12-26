@@ -1,0 +1,64 @@
+# Only what differs from the detekt defaults (buildUponDefaultConfig)
+console-reports:
+  active: false
+
+complexity:
+  CyclomaticComplexMethod:
+    # a when that only maps keys to values is easy to read
+    ignoreSimpleWhenEntries: true
+  LongMethod:
+    # default is 60, but with formatting and compose it's nearly impossible to have short methods
+    threshold: 100
+  LongParameterList:
+    functionThreshold: 16
+    # view models get their repositories here
+    constructorThreshold: 8
+    ignoreDefaultParameters: true
+  TooManyFunctions:
+    active: false
+
+exceptions:
+  InstanceOfCheckForException:
+    excludes: &tests ['**/test/**', '**/commonTest/**', '**/androidHostTest/**', '**/androidDeviceTest/**']
+  SwallowedException:
+    active: false
+  ThrowingExceptionsWithoutMessageOrCause:
+    excludes: *tests
+  TooGenericExceptionCaught:
+    active: false
+  TooGenericExceptionThrown:
+    active: false
+
+naming:
+  FunctionNaming:
+    excludes: *tests
+    ignoreAnnotated: ['Composable']
+  TopLevelPropertyNaming:
+    constantPattern: '[A-Z][_A-Za-z0-9]*'
+
+performance:
+  ForEachOnRange:
+    excludes: *tests
+  SpreadOperator:
+    excludes: *tests
+
+potential-bugs:
+  UnsafeCallOnNullableType:
+    excludes: *tests
+
+style:
+  MagicNumber:
+    excludes: *tests
+    ignorePropertyDeclaration: true
+    ignoreLocalVariableDeclaration: true
+    ignoreEnums: true
+    ignoreFunction: ['combine']
+  MaxLineLength:
+    # Resolved when formatting with ktfmt
+    active: false
+  ReturnCount:
+    excludeLabeled: true
+    excludeGuardClauses: true
+  WildcardImport:
+    # string resources, one import per text otherwise
+    excludeImports: ['calculator.core.common.generated.resources.*']

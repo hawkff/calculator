@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Calculator for Android
+  ~ SPDX-License-Identifier: GPL-3.0-or-later
+  ~ Copyright holders are listed in COPYRIGHT.
+  -->
+
+<!-- the radius is clamped to half the height, so any size gets round ends -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="1000dp" />
+    <solid android:color="@color/ic_shortcut_background" />
+</shape>

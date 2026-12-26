@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Calculator for Android
+  ~ SPDX-License-Identifier: GPL-3.0-or-later
+  ~ Copyright holders are listed in COPYRIGHT.
+  -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:bottom="2.0dip"
+        android:left="2.0dip"
+        android:right="2.0dip"
+        android:top="2.0dip">
+        <shape android:shape="oval">
+            <size
+                android:width="44.0dip"
+                android:height="44.0dip" />
+            <solid android:color="@color/ic_shortcut_background" />
+        </shape>
+    </item>
+    <item
+        android:bottom="12.0dip"
+        android:drawable="@drawable/ic_calculator_foreground"
+        android:left="12.0dip"
+        android:right="12.0dip"
+        android:top="12.0dip" />
+</layer-list>

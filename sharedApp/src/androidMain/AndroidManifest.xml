@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Calculator for Android
+  ~ SPDX-License-Identifier: GPL-3.0-or-later
+  ~ Copyright holders are listed in COPYRIGHT.
+  -->
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+        <activity
+            android:name="xyz.serenitty.calculator.ConverterWidgetConfigureActivity"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
+            </intent-filter>
+        </activity>
+        <receiver
+            android:name="xyz.serenitty.calculator.feature.glance.converter.ConverterWidgetReceiver"
+            android:exported="false"
+            android:label="@string/converter_title">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/converter_widget_info" />
+        </receiver>
+    </application>
+</manifest>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Calculator for Android
+  ~ SPDX-License-Identifier: GPL-3.0-or-later
+  ~ Copyright holders are listed in COPYRIGHT.
+  -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/ic_shortcut_background" />
+    <foreground>
+        <inset
+            android:drawable="@drawable/ic_date_calculator_foreground"
+            android:inset="29.999996%" />
+    </foreground>
+</adaptive-icon>

@@ -1,0 +1,18 @@
+<!--
+  ~ Calculator for Android
+  ~ SPDX-License-Identifier: GPL-3.0-or-later
+  ~ Copyright holders are listed in COPYRIGHT.
+  -->
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="170dp"
+    android:height="170dp"
+    android:viewportWidth="170"
+    android:viewportHeight="170">
+    <path
+        android:fillColor="#000000"
+        android:pathData="M37,79.3H133.69V91.99H37V79.3Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M92.6,37L92.6,133.69H79.91L79.91,37L92.6,37Z" />
+</vector>
